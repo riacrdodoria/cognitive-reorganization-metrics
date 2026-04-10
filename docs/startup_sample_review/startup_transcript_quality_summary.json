@@ -1,0 +1,10 @@
+{
+  "total_files": 36,
+  "likely_bad_files": [
+    "2025.03.02PulsoE-life.txt"
+  ],
+  "flag_counts": {
+    "english_dominant": 1,
+    "many_short_english_lines": 1
+  }
+}

@@ -1,0 +1,37 @@
+file_name,line_count,timestamp_lines,timestamp_ratio,speaker_lines,speaker_count,top_speakers,word_count,pt_marker_count,en_marker_count,es_marker_count,repetition_ratio,gibberish_ratio,weird_english_ratio,flags,likely_bad
+2024.10.14ElifePulse.txt,858,858,1.0,532,4,Ricardo José Dória (178); Pedro Battistini (156); Tayná Fernandes (126); SMALL TEAM CABEÇOTE (72),13452,3226,57,352,0.8816,0.0,0.0,,False
+2024.10.14UltraChargePulse.txt,504,504,1.0,333,4,Ricardo José Dória (145); Thiago Tavares dos Santos (93); jose lucas lima berretta (67); Teixeira (28),11491,2844,9,260,0.8708,0.0,0.0,,False
+2024.10.25UltraChargePulse.txt,513,513,1.0,322,4,Ricardo José Dória (116); Thiago Tavares dos Santos (92); jose lucas lima berretta (58); Matheus Teixeira (56),12320,3022,6,306,0.8636,0.0,0.0,,False
+2024.10.28ElifePulse.txt,532,532,1.0,348,4,Pedro Battistini (112); Giovane Souza (86); Tayná Fernandes (80); Ricardo José Dória (70),12412,2969,12,271,0.8668,0.0,0.0,,False
+2024.11.04ElifePulse.txt,461,461,1.0,349,4,Pedro Battistini (121); Ricardo José Dória (92); Giovane Souza (68); Tayná Fernandes (68),10585,2507,9,227,0.8559,0.0,0.0,,False
+2024.11.04UltraChargePulse.txt,420,420,1.0,281,4,Thiago Tavares dos Santos (112); Ricardo José Dória (96); jose lucas lima berretta (41); Matheus Teixeira (32),11736,2715,6,253,0.8525,0.0,0.0,,False
+2024.11.11PulsoE-life.txt,670,670,1.0,435,4,Pedro Battistini (127); Ricardo José Dória (121); Tayná Fernandes (96); Giovane Souza (91),13374,3192,12,278,0.8647,0.0,0.0,,False
+2024.11.11PulsoUltraCharge.txt,431,431,1.0,302,4,Thiago Tavares dos Santos (113); Ricardo José Dória (110); jose lucas lima berretta (47); Matheus Teixeira (32),10547,2422,11,260,0.8486,0.0,0.0,,False
+2024.11.18PulsoE-life.txt,507,507,1.0,385,4,Ricardo José Dória (110); Pedro Battistini (107); Tayná Fernandes (91); SMALL TEAM CABEÇOTE (77),12119,2863,26,255,0.8611,0.0,0.0,,False
+2024.11.18PulsoUltraCharge.txt,368,368,1.0,215,4,Ricardo José Dória (91); Thiago Tavares dos Santos (64); jose lucas lima berretta (53); Matheus Teixeira (7),11283,2671,16,264,0.8538,0.0,0.0,,False
+2024.12.02PulsoE-life.txt,922,922,1.0,605,4,SMALL TEAM CABEÇOTE (181); Pedro Battistini (165); Ricardo José Dória (146); Tayná Fernandes (113),10826,2430,86,212,0.8578,0.0,0.0,,False
+2024.12.09PulsoUltraCharge.txt,514,514,1.0,342,4,Thiago Tavares dos Santos (134); Ricardo José Dória (115); Matheus Teixeira (57); jose lucas lima berretta (36),12140,2834,9,305,0.8512,0.0,0.0,,False
+2024.12.13PulsoUltraCharge.txt,491,491,1.0,330,3,Ricardo José Dória (128); Matheus Teixeira (113); jose lucas lima berretta (89),10933,2445,9,233,0.8612,0.0,0.0,,False
+2024.12.16PulsoE-life.txt,662,662,1.0,444,4,Ricardo José Dória (133); Pedro Battistini (128); SMALL TEAM CABEÇOTE (112); Tayná Fernandes (71),12707,3100,48,266,0.8628,0.0,0.0,,False
+2024.12.23PulsoE-life.txt,531,531,1.0,343,4,Ricardo José Dória (142); Giovane Souza (89); Tayná Fernandes (70); Pedro Battistini (42),11622,2667,3,239,0.8567,0.0,0.0,,False
+2024.12.23PulsoUltraCharge.txt,439,439,1.0,297,4,Ricardo José Dória (114); Thiago Tavares dos Santos (87); jose lucas lima berretta (63); Matheus Teixeira (33),10506,2286,6,244,0.8414,0.0,0.0,,False
+2025.01.06PulsoE-life.txt,501,501,1.0,308,3,Pedro Battistini (121); Ricardo José Dória (96); SMALL TEAM CABEÇOTE (91),13383,3197,26,285,0.8673,0.0,0.0,,False
+2025.01.06PulsoUltraCharge.txt,657,657,1.0,389,3,Thiago Tavares dos Santos (141); Ricardo José Dória (137); jose lucas lima berretta (111),14465,3286,7,349,0.8752,0.0,0.0,,False
+2025.01.13PulsoE-life.txt,471,471,1.0,290,4,Ricardo José Dória (100); SMALL TEAM CABEÇOTE (81); Pedro Battistini (63); Tayná Fernandes (46),13522,3362,55,308,0.8724,0.0,0.0021,,False
+2025.01.13PulsoUltraCharge.txt,415,415,1.0,255,4,Ricardo José Dória (107); Thiago Tavares dos Santos (71); jose lucas lima berretta (54); Matheus Teixeira (23),11783,2666,4,260,0.8628,0.0,0.0,,False
+2025.02.10PulsoE-life.txt,481,481,1.0,344,3,SMALL TEAM CABEÇOTE (130); Ricardo José Dória (124); Tayná Fernandes (90),10766,2771,56,272,0.8583,0.0,0.0,,False
+2025.02.24PulsoE-life.txt,405,405,1.0,291,4,Ricardo José Dória (120); Giovane Souza (83); Pedro Battistini (57); Tayná Fernandes (31),11334,2616,8,235,0.851,0.0,0.0,,False
+2025.02.24PulsoUltraCharge.txt,391,391,1.0,274,4,jose lucas lima berretta (97); Ricardo José Dória (90); Thiago Tavares dos Santos (73); Matheus Teixeira (14),10186,2327,4,237,0.845,0.0,0.0,,False
+2025.03.02PulsoE-life.txt,736,736,1.0,484,4,Giovane Souza (129); Tayná Fernandes (127); Pedro Battistini (124); Ricardo José Dória (104),7271,20,1146,2,0.7237,0.0462,0.1495,english_dominant;many_short_english_lines,True
+2025.03.02PulsoUltraCharge.txt,324,324,1.0,220,4,Thiago Tavares dos Santos (73); Ricardo José Dória (71); jose lucas lima berretta (56); Matheus Teixeira (20),10147,2270,3,221,0.8437,0.0,0.0,,False
+2025.03.10xPulsoUltraCharge.txt,12,12,1.0,12,1,Ricardo José Dória (12),1166,318,1,29,0.6758,0.0,0.0,,False
+2025.03.17PulsoE-life.txt,718,718,1.0,314,5,Ricardo José Dória (145); Giovane Souza (118); Pedro Battistini (33); Tayná Fernandes (17); Speaker (1),15774,3749,25,337,0.8771,0.0,0.0,,False
+2025.03.17PulsoUltraCharge.txt,386,386,1.0,245,5,Ricardo José Dória (106); Thiago Tavares dos Santos (88); jose lucas lima berretta (37); Matheus Teixeira (13); Speaker (1),11799,2825,6,271,0.8527,0.0,0.0,,False
+2025.03.24PulsoE-life.txt,559,559,1.0,378,5,Ricardo José Dória (139); Giovane Souza (106); Pedro Battistini (103); Tayná Fernandes (29); Speaker (1),9569,2245,12,228,0.8395,0.0,0.0,,False
+2025.03.25PulsoUltraCharge.txt,358,358,1.0,234,5,Ricardo José Dória (96); Thiago Tavares dos Santos (92); jose lucas lima berretta (37); Matheus Teixeira (8); Speaker (1),10694,2667,14,264,0.8439,0.0,0.0,,False
+2025.03.31PulsoE-life.txt,441,441,1.0,261,5,Ricardo José Dória (97); SMALL TEAM CABEÇOTE (82); Pedro Battistini (66); Tayná Fernandes (15); Speaker (1),14227,3296,43,318,0.8601,0.0,0.0,,False
+2025.03.31PulsoUltraCharge.txt,357,357,1.0,240,5,Thiago Tavares dos Santos (99); Ricardo José Dória (98); jose lucas lima berretta (33); Matheus Teixeira (9); Speaker (1),9906,2278,10,241,0.8395,0.0,0.0,,False
+2025.04.07PulsoE-life.txt,767,767,1.0,425,5,Ricardo José Dória (148); Giovane Souza (102); Tayná Fernandes (94); Pedro Battistini (80); Speaker (1),14193,3221,8,308,0.8711,0.0,0.0,,False
+2025.04.07PulsoUltraCharge.txt,542,542,1.0,308,4,Ricardo José Dória (123); jose lucas lima berretta (121); Thiago Tavares dos Santos (63); Speaker (1),14026,3041,15,272,0.8727,0.0,0.0,,False
+2025.04.14PulsoE-life.txt,417,417,1.0,261,5,Ricardo José Dória (117); Pedro Battistini (65); Tayná Fernandes (62); SMALL TEAM CABEÇOTE (16); Speaker (1),12825,3377,35,317,0.8762,0.0,0.0,,False
+2025.04.14PulsoUltraCharge.txt,475,475,1.0,278,4,Ricardo José Dória (128); jose lucas lima berretta (86); Matheus Teixeira (63); Speaker (1),13318,3132,9,258,0.8708,0.0,0.0,,False
